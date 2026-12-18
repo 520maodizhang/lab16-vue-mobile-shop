@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.slidep/
+.vite/
+*.log
+.DS_Store
